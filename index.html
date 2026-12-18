@@ -628,6 +628,11 @@ footer{margin-top:140px;border-top:1px solid rgba(160,195,255,.09);padding:84px 
 .price-note strong{color:var(--text);font-weight:700}
 .price-note a{color:var(--gold2);font-weight:700;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
 .price-note a:hover{color:var(--gold)}
+.exness-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.price-note a.exness-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:10px 18px;min-height:44px;border-radius:999px;border:1px solid rgba(245,179,1,.55);background:rgba(245,179,1,.07);color:var(--gold2);font-size:13.5px;font-weight:700;line-height:1.35;text-align:center;text-decoration:none;white-space:normal;transition:transform .45s var(--ease),background .3s ease,border-color .3s ease}
+.price-note a.exness-btn:hover{border-color:var(--gold);background:rgba(245,179,1,.14);color:var(--gold2);transform:translateY(-1px)}
+.price-note a.exness-btn.primary{background:linear-gradient(180deg,var(--gold2),var(--gold));border-color:transparent;color:#241a00}
+.price-note a.exness-btn.primary:hover{color:#241a00;filter:brightness(1.04)}
 .price-honest{color:var(--faint);font-size:12.5px;line-height:1.8;max-width:680px;margin:6px auto 0;text-align:center}
 @media (max-width:980px){
   .price-grid{grid-template-columns:1fr;max-width:520px;margin-left:auto;margin-right:auto;gap:34px}
@@ -638,6 +643,8 @@ footer{margin-top:140px;border-top:1px solid rgba(160,195,255,.09);padding:84px 
   .price-card{padding:36px 26px 28px;border-radius:26px}
   .price-note{font-size:14px}
   .price-note a{white-space:normal}
+  .exness-actions{flex-direction:column;align-items:stretch}
+  .price-note a.exness-btn{width:100%}
 }
 
 </style>
@@ -1451,7 +1458,12 @@ footer{margin-top:140px;border-top:1px solid rgba(160,195,255,.09);padding:84px 
         </div>
         <div class="price-note">
           <span class="ic" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
-          <span>Pendaftaran akun baru wajib menggunakan tautan resmi Exness: <a href="https://one.toexness.com/a/2ciz2nspcv?platform=mobile" target="_blank" rel="noopener">Daftar Akun Exness Baru ↗</a></span>
+          <span>Pendaftaran akun baru wajib menggunakan tautan resmi Exness:
+            <span class="exness-actions">
+              <a class="exness-btn primary" href="https://one.toexness.com/intl/id/a/2ciz2nspcv" target="_blank" rel="noopener">Daftar Akun Exness Baru (Web) ↗</a>
+              <a class="exness-btn" href="https://one.toexness.com/a/2ciz2nspcv?platform=mobile" target="_blank" rel="noopener">Install Aplikasi Exness ↗</a>
+            </span>
+          </span>
         </div>
         <p class="price-honest">Catatan jujur: biaya langganan adalah biaya perangkat lunak MiraTrade — bukan deposit trading, bukan titipan dana, dan tidak menjamin profit. Dana trading Anda tetap berada di akun Exness milik Anda sendiri, dan hasil trading tetap berisiko rugi.</p>
       </div>
