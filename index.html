@@ -54,9 +54,9 @@ button{font-family:inherit;cursor:pointer}
 /* ---------- header ---------- */
 header{position:sticky;top:0;z-index:50;background:rgba(4,8,17,.72);backdrop-filter:blur(18px) saturate(1.25);-webkit-backdrop-filter:blur(18px) saturate(1.25);border-bottom:1px solid rgba(160,195,255,.07);transition:background .4s ease,border-color .4s ease}
 header.scrolled{background:rgba(4,8,17,.92);border-bottom-color:var(--line-gold)}
-.nav{display:flex;align-items:center;gap:36px;height:74px;max-width:1260px;margin:0 auto;padding:0 28px}
-.nav nav{display:flex;gap:24px;margin-left:auto}
-.nav nav a{font-size:13.5px;font-weight:500;letter-spacing:.03em;color:#c4d0e4;padding:12px 2px;position:relative;transition:color .3s ease}
+.nav{display:flex;align-items:center;gap:24px;height:74px;max-width:1300px;margin:0 auto;padding:0 28px}
+.nav nav{display:flex;gap:18px;margin-left:auto}
+.nav nav a{font-size:13px;font-weight:500;letter-spacing:.02em;color:#c4d0e4;padding:12px 2px;position:relative;transition:color .3s ease;white-space:nowrap}
 .nav nav a::after{content:"";position:absolute;left:0;right:100%;bottom:6px;height:2px;border-radius:2px;background:var(--gold);transition:right .45s var(--ease)}
 .nav nav a:hover{color:var(--gold2)}
 .nav nav a:hover::after{right:0}
@@ -424,6 +424,130 @@ footer{margin-top:140px;border-top:1px solid rgba(160,195,255,.09);padding:84px 
 @media (max-width:980px){.tv-grid{grid-template-columns:1fr}.tv-widget{height:480px}}
 @media (max-width:640px){.tv-chart{height:420px}.tv-shell{padding:8px;border-radius:22px}.tv-panel{padding:18px 14px;border-radius:22px}.tv-widget{height:440px}.tv-tab{padding:10px 15px;font-size:13px;flex:1 1 calc(33.333% - 10px)}.tv-meta{justify-content:center;text-align:center}}
 
+/* ---------- transparansi bot ---------- */
+.trust-top{display:grid;grid-template-columns:.92fr 1.08fr;gap:56px;margin-top:70px;align-items:start}
+.trust-copy h3{margin:0 0 16px;font-size:clamp(27px,3vw,36px);font-weight:800;letter-spacing:-.025em;line-height:1.18}
+.trust-copy>p{margin:0;color:var(--muted);line-height:1.82;font-size:15.5px}
+.trust-copy>p strong{color:var(--text);font-weight:700}
+.preset-list{display:grid;gap:12px;margin-top:30px}
+.preset{display:flex;gap:18px;align-items:flex-start;background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:20px;padding:20px 22px;transition:border-color .35s ease,transform .45s var(--ease)}
+.preset:hover{border-color:var(--line-gold);transform:translateY(-2px)}
+.preset .p-dot{flex:none;width:34px;height:34px;border-radius:50%;border:1.5px solid rgba(160,195,255,.35);display:grid;place-items:center;margin-top:2px}
+.preset .p-dot::after{content:"";width:10px;height:10px;border-radius:50%;background:transparent}
+.preset.on{border-color:rgba(16,201,141,.45)}
+.preset.on .p-dot{border-color:var(--green)}
+.preset.on .p-dot::after{background:var(--green)}
+.preset b{display:block;font-size:17px;font-weight:800;letter-spacing:-.01em}
+.preset b span{color:var(--gold2);font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin-left:10px;vertical-align:2px}
+.preset p{margin:5px 0 0;color:var(--muted);font-size:14px;line-height:1.7}
+.analisa{margin-top:22px;border:1px solid rgba(245,179,1,.32);background:linear-gradient(180deg,rgba(245,179,1,.07),rgba(245,179,1,.02));border-radius:22px;padding:24px 26px}
+.analisa-head{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.analisa-head b{font-size:16px;font-weight:800;display:inline-flex;gap:10px;align-items:center}
+.analisa-head b svg{color:var(--green)}
+.analisa-status{color:var(--gold2);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.analisa-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}
+.analisa-cell{background:rgba(2,6,14,.5);border:1px solid rgba(160,195,255,.12);border-radius:15px;padding:14px;min-width:0}
+.analisa-cell small{display:block;color:var(--faint);font-size:10.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
+.analisa-cell b{display:block;margin-top:7px;font-size:17px;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
+.analisa-cell b em{font-style:normal;color:var(--green);font-size:12px;letter-spacing:.06em}
+.analisa p{margin:16px 0 0;color:var(--muted);font-size:14px;line-height:1.75}
+.analisa p strong{color:var(--text)}
+.score-bar{height:6px;border-radius:99px;background:rgba(160,195,255,.14);margin-top:16px;overflow:hidden}
+.score-bar i{display:block;height:100%;width:62%;border-radius:99px;background:linear-gradient(90deg,var(--green-deep),var(--green))}
+/* light settings panel mockup, like the app's Robot Saya screen */
+.robot-panel{background:#f4f7fb;color:#101828;border-radius:32px;padding:28px;box-shadow:0 40px 90px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.6)}
+.rp-head{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.rp-head b{font-size:15px;font-weight:800;display:inline-flex;gap:9px;align-items:center}
+.rp-head b svg{color:#059669}
+.rp-head span{color:#059669;font-size:13.5px;font-weight:700}
+.rp-accounts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.rp-acc{border:1px solid #dbe4ef;background:#eef2f8;border-radius:16px;padding:16px 18px}
+.rp-acc.real{background:#059669;border-color:#059669;color:#fff}
+.rp-acc b{display:block;font-size:15.5px;font-weight:800}
+.rp-acc span{display:block;margin-top:4px;font-size:12.5px;color:#667085;line-height:1.55}
+.rp-acc.real span{color:#c9f5e3}
+.rp-note{margin:14px 2px 0;color:#b54708;font-size:12.5px;line-height:1.65;font-weight:600}
+.rp-grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+.rp-field label{display:block;color:#667085;font-size:12.5px;font-weight:600;margin-bottom:8px}
+.rp-seg{display:flex;background:#e9eef6;border-radius:13px;padding:4px;gap:4px}
+.rp-seg span{flex:1;text-align:center;padding:10px 4px;border-radius:10px;font-size:13px;font-weight:700;color:#475467;white-space:nowrap}
+.rp-seg span.on{background:#fff;color:#059669;box-shadow:0 2px 8px rgba(16,24,40,.12)}
+.rp-input{border:1px solid #d0d9e6;background:#fff;border-radius:13px;padding:13px 15px;font-size:14.5px;font-weight:600;font-variant-numeric:tabular-nums;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.rp-input small{color:#98a2b3;font-size:12px;font-weight:600}
+.rp-analisa{margin-top:18px;border:1px solid #dbe4ef;background:#fff;border-radius:16px;padding:16px 18px}
+.rp-analisa .ra-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;font-weight:800}
+.rp-analisa .ra-head span{color:#dc6803;font-size:13px}
+.rp-analisa p{margin:8px 0 0;color:#475467;font-size:13px;line-height:1.65;font-variant-numeric:tabular-nums}
+.rp-sec{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:24px;flex-wrap:wrap}
+.rp-sec b{font-size:16.5px;font-weight:800;display:inline-flex;gap:9px;align-items:center}
+.rp-sec b svg{color:#dc6803}
+.rp-on{background:#d3f8df;color:#067647;font-size:12px;font-weight:800;border-radius:9px;padding:6px 12px;letter-spacing:.04em}
+.rp-tpsl{margin-top:16px;border:1px solid #dbe4ef;background:#fff;border-radius:16px;padding:18px}
+.rp-tpsl>b{font-size:14.5px;font-weight:800}
+.rp-tpsl .rp-grid2{margin-top:14px}
+.rp-tpsl label.tp{color:#067647}.rp-tpsl label.sl{color:#d92d20}
+.rp-tpsl .hint{color:#98a2b3;font-size:12px;margin-top:6px;font-variant-numeric:tabular-nums}
+.rp-filters{margin-top:16px;border:1px solid #dbe4ef;background:#fff;border-radius:16px;padding:8px 18px}
+.rp-filter{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:13px 0;border-bottom:1px solid #eef2f8;font-size:13.5px;font-weight:600}
+.rp-filter:last-child{border-bottom:none}
+.rp-filter .chk{display:inline-grid;place-items:center;width:21px;height:21px;border-radius:6px;background:#059669;color:#fff;flex:none;margin-right:10px;vertical-align:-5px}
+.rp-filter .win{color:#475467;font-variant-numeric:tabular-nums;white-space:nowrap;font-size:12.5px}
+.rp-cta{margin-top:22px;background:linear-gradient(180deg,#0bbf83,#059669);color:#fff;text-align:center;font-weight:800;font-size:15.5px;border-radius:15px;padding:17px;box-shadow:0 14px 34px rgba(5,150,105,.3)}
+.rp-caption{text-align:center;color:var(--faint);font-size:12px;letter-spacing:.03em;margin-top:18px;line-height:1.7}
+/* example settings table */
+.trust-cols{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;margin-top:26px;align-items:start}
+.trust-box{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--radius);padding:38px 36px;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.trust-box h3{margin:0 0 8px;font-size:24px;font-weight:800;letter-spacing:-.02em;display:flex;gap:14px;align-items:center}
+.trust-box h3 .ic{width:46px;height:46px;flex:none;border-radius:15px;display:grid;place-items:center;border:1px solid var(--line-gold);background:rgba(245,179,1,.06);color:var(--gold2)}
+.trust-box h3 .ic.green{border-color:rgba(16,201,141,.35);background:rgba(16,201,141,.07);color:var(--green)}
+.trust-box .box-sub{margin:0 0 8px;color:var(--muted);font-size:14px;line-height:1.75}
+.set-table{width:100%;border-collapse:collapse;margin-top:14px;font-size:14.5px}
+.set-table th,.set-table td{padding:15px 4px;border-top:1px solid rgba(160,195,255,.1);text-align:left;vertical-align:top;line-height:1.6}
+.set-table th{font-weight:600;color:var(--muted);width:52%}
+.set-table td{font-weight:800;color:var(--text);font-variant-numeric:tabular-nums;text-align:right}
+.set-table td small{display:block;font-weight:500;color:var(--faint);font-size:12px;margin-top:2px}
+.set-table td .g{color:var(--green)}.set-table td .r{color:#f0857d}.set-table td .y{color:var(--gold2)}
+.protect-list{display:grid;gap:0;margin-top:10px}
+.protect{display:flex;gap:16px;padding:17px 0;border-top:1px solid rgba(160,195,255,.1)}
+.protect .ic{flex:none;width:40px;height:40px;border-radius:13px;display:grid;place-items:center;border:1px solid rgba(16,201,141,.32);background:rgba(16,201,141,.06);color:var(--green)}
+.protect b{display:block;font-size:15.5px;font-weight:800}
+.protect p{margin:4px 0 0;color:var(--muted);font-size:13.5px;line-height:1.7}
+.protect p strong{color:var(--text)}
+/* demo vs real + honest block */
+.trust-bottom{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:26px;align-items:stretch}
+.demo-real{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+.dr-card{border:1px solid var(--line);border-radius:20px;padding:24px 22px;background:rgba(2,6,14,.4)}
+.dr-card.real{border-color:rgba(16,201,141,.4);background:rgba(16,201,141,.05)}
+.dr-card .dr-tag{font-size:10.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--faint)}
+.dr-card.real .dr-tag{color:var(--green)}
+.dr-card b{display:block;margin-top:10px;font-size:19px;font-weight:800;letter-spacing:-.01em}
+.dr-card p{margin:8px 0 0;color:var(--muted);font-size:13.5px;line-height:1.72}
+.funds-note{display:flex;gap:14px;margin-top:20px;border-top:1px solid rgba(160,195,255,.1);padding-top:20px;color:var(--muted);font-size:14px;line-height:1.78}
+.funds-note svg{flex:none;color:var(--gold2);margin-top:2px}
+.funds-note strong{color:var(--text)}
+.honest{background:radial-gradient(480px 300px at 100% 0%,rgba(245,179,1,.09),transparent 66%),linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line-gold)}
+.honest ul{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:0}
+.honest li{display:flex;gap:14px;padding:15px 0;border-top:1px solid rgba(160,195,255,.1);color:var(--muted);font-size:14.5px;line-height:1.78}
+.honest li svg{flex:none;color:var(--gold);margin-top:3px}
+.honest li strong{color:var(--text);font-weight:700}
+.honest .honest-close{margin:20px 0 0;color:var(--gold2);font-size:15px;font-weight:700;line-height:1.75}
+.trust-cta{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:52px}
+@media (max-width:980px){
+  .trust-top,.trust-cols,.trust-bottom{grid-template-columns:1fr}
+  .trust-top{gap:40px}
+}
+@media (max-width:640px){
+  .robot-panel{padding:22px 18px;border-radius:26px}
+  .rp-accounts,.rp-grid2{grid-template-columns:1fr}
+  .rp-seg span{font-size:12.5px}
+  .trust-box{padding:32px 24px}
+  .demo-real{grid-template-columns:1fr}
+  .analisa-grid{grid-template-columns:1fr 1fr}
+  .analisa-cell:last-child{grid-column:1/-1}
+  .set-table th{width:48%}
+  .trust-cta .btn{width:100%;max-width:440px}
+}
+
 </style>
 </head>
 <body>
@@ -441,6 +565,7 @@ footer{margin-top:140px;border-top:1px solid rgba(160,195,255,.09);padding:84px 
       <a href="#berita">Berita</a>
       <a href="#fitur">Fitur</a>
       <a href="#cara-kerja">Cara Kerja</a>
+      <a href="#transparansi">Transparansi</a>
       <a href="#faq">FAQ</a>
     </nav>
     <div class="nav-cta">
@@ -456,6 +581,7 @@ footer{margin-top:140px;border-top:1px solid rgba(160,195,255,.09);padding:84px 
     <a href="#berita">Berita &amp; Kalender</a>
     <a href="#fitur">Fitur</a>
     <a href="#cara-kerja">Cara Kerja</a>
+    <a href="#transparansi">Transparansi Bot</a>
     <a href="#faq">FAQ</a>
     <a class="btn btn-white" href="https://miratrade.biz.id/?install=1" target="_blank" rel="noopener">Install Aplikasi →</a>
   </div>
@@ -939,6 +1065,192 @@ footer{margin-top:140px;border-top:1px solid rgba(160,195,255,.09);padding:84px 
     </div>
   </section>
 
+  <!-- TRANSPARANSI BOT -->
+  <section id="transparansi">
+    <div class="wrap">
+      <div class="rule" aria-hidden="true"></div>
+      <h2>Transparansi Bot —<br>Settingnya Terbuka, <em>Bukan Kotak Hitam</em></h2>
+      <p class="lead">Di layar <strong>Robot Saya</strong>, semua pengaturan bot GRID tampil apa adanya dan bisa Anda ubah sendiri: profil risiko, ukuran lot, jarak grid, TP &amp; SL, sampai filter beritanya. Tidak ada parameter rahasia yang disembunyikan dari Anda.</p>
+
+      <div class="trust-top">
+        <div>
+          <div class="robot-panel" aria-hidden="true">
+            <div class="rp-head">
+              <b><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M3 11h18M7 15.5h4"/></svg>Akun Trading Bot</b>
+              <span>+ Tambah Akun Real</span>
+            </div>
+            <div class="rp-accounts">
+              <div class="rp-acc"><b>Akun Demo</b><span>Latihan tanpa uang asli</span></div>
+              <div class="rp-acc real"><b>Exness Real</b><span>Akun Exness milik Anda sendiri</span></div>
+            </div>
+            <p class="rp-note">Bila saldo real belum mencukupi, aplikasi mengingatkan Anda untuk deposit langsung ke Exness agar order real tidak ditolak broker — dana tidak pernah dititipkan ke MiraTrade.</p>
+            <div class="rp-grid2">
+              <div class="rp-field"><label>Jenis</label><div class="rp-seg"><span class="on">GRID</span><span>CUSTOM</span></div></div>
+              <div class="rp-field"><label>Instrumen (contoh)</label><div class="rp-input">XAUUSD (METAL) <small>▾</small></div></div>
+            </div>
+            <div class="rp-grid2">
+              <div class="rp-field"><label>Arah perdagangan</label><div class="rp-seg"><span class="on">Pembalikan</span><span>Searah</span><span>Dua Arah</span></div></div>
+              <div class="rp-field"><label>Strategi</label><div class="rp-input">Kustom <small>▾</small></div></div>
+            </div>
+            <div class="rp-analisa">
+              <div class="ra-head"><span style="color:#101828">Analisa Market Bot</span><span>Memantau Setup</span></div>
+              <p>RSI 59,5 · UPTREND&nbsp;&nbsp;Skor Konfluensi: 36/58<br>Menunggu konfirmasi entry (RSI 59,5, Skor 36/58)</p>
+            </div>
+            <div class="rp-sec"><b>Pengaturan grid</b><span>Grid Dinamis&nbsp; <span class="rp-on">Aktifkan</span></span></div>
+            <div class="rp-grid2">
+              <div class="rp-field"><label>Tingkat grid (tingkat)</label><div class="rp-input">2</div></div>
+              <div class="rp-field"><label>Jumlah order per tingkat (lot)</label><div class="rp-input">0,01</div></div>
+              <div class="rp-field"><label>Jarak grid (poin)</label><div class="rp-input">250</div></div>
+              <div class="rp-field"><label>SL Ekuitas (%)</label><div class="rp-input">8</div></div>
+            </div>
+            <div class="rp-tpsl">
+              <b>Pengaturan TP &amp; SL</b>
+              <div class="rp-grid2">
+                <div class="rp-field"><label class="tp">Take Profit (TP) (poin)</label><div class="rp-input">320</div><div class="hint">+3.20</div></div>
+                <div class="rp-field"><label class="sl">Stop Loss (SL) (poin)</label><div class="rp-input">500</div><div class="hint">-5.00</div></div>
+              </div>
+            </div>
+            <div class="rp-sec"><b><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6z"/></svg>Filter perdagangan</b><span class="rp-on">Aktifkan</span></div>
+            <div class="rp-filters">
+              <div class="rp-filter"><span><span class="chk">✓</span>Berita berdampak tinggi</span><span class="win">10 m / 40 m</span></div>
+              <div class="rp-filter"><span><span class="chk">✓</span>Berita berdampak menengah</span><span class="win">5 m / 20 m</span></div>
+              <div class="rp-filter"><span><span class="chk">✓</span>Jendela Tanpa Perdagangan</span><span class="win">30 m / 30 m</span></div>
+            </div>
+            <div class="rp-grid2">
+              <div class="rp-field"><label>Batas Drawdown Harian (%)</label><div class="rp-input">5</div></div>
+              <div class="rp-field"><label>Batas Spread Maksimal (poin)</label><div class="rp-input">45</div></div>
+            </div>
+            <div class="rp-cta">▶&nbsp; Aktifkan Bot Grid</div>
+          </div>
+          <p class="rp-caption">Ilustrasi ulang layar Robot Saya di aplikasi · nilai yang tampil adalah contoh setting, bukan rekomendasi dan bukan data akun siapa pun</p>
+        </div>
+
+        <div class="trust-copy">
+          <h3>Anda yang memilih profil risikonya</h3>
+          <p>Bot GRID MiraTrade tidak memaksa satu gaya untuk semua orang. Pilih <strong>preset strategi</strong> yang sesuai dengan toleransi risiko Anda, atau atur semuanya sendiri lewat mode Kustom — setiap angka terlihat sebelum bot diaktifkan.</p>
+          <div class="preset-list">
+            <div class="preset">
+              <span class="p-dot" aria-hidden="true"></span>
+              <div><b>Konservatif</b><p>Untuk yang mengutamakan kehati-hatian: langkah grid lebih longgar dan eksposur lebih kecil.</p></div>
+            </div>
+            <div class="preset">
+              <span class="p-dot" aria-hidden="true"></span>
+              <div><b>Optimal</b><p>Keseimbangan antara peluang dan risiko untuk penggunaan sehari-hari.</p></div>
+            </div>
+            <div class="preset">
+              <span class="p-dot" aria-hidden="true"></span>
+              <div><b>Agresif <span>Risiko lebih tinggi</span></b><p>Eksposur lebih besar untuk yang paham dan siap menanggung risikonya.</p></div>
+            </div>
+            <div class="preset on">
+              <span class="p-dot" aria-hidden="true"></span>
+              <div><b>Kustom</b><p>Atur sendiri tingkat grid, lot, jarak, TP, SL, dan filternya — seperti contoh panel di samping.</p></div>
+            </div>
+          </div>
+
+          <div class="analisa">
+            <div class="analisa-head">
+              <b><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l5-6 4 3 6-8"/><path d="M14 6h4v4"/></svg>Analisa Market Bot sebelum entry</b>
+              <span class="analisa-status">Memantau Setup</span>
+            </div>
+            <div class="analisa-grid">
+              <div class="analisa-cell"><small>RSI</small><b>59,5</b></div>
+              <div class="analisa-cell"><small>Tren</small><b><em>UPTREND</em></b></div>
+              <div class="analisa-cell"><small>Skor Konfluensi</small><b>36<span style="color:var(--faint);font-size:13px">/58</span></b></div>
+            </div>
+            <div class="score-bar" aria-hidden="true"><i></i></div>
+            <p>Contoh tampilan di aplikasi: bot membaca <strong>RSI, arah tren, dan Skor Konfluensi</strong>, lalu berstatus <strong>“Memantau Setup — menunggu konfirmasi entry”</strong>. Jadi bot tidak asal membuka posisi; ia menunggu syaratnya terpenuhi. Nilai di atas adalah contoh sesaat, berubah mengikuti pasar.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="trust-cols">
+        <div class="trust-box">
+          <h3><span class="ic" aria-hidden="true"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 6h16M4 11h16M4 16h16M4 21h16"/></svg></span>Contoh setting grid yang terbuka</h3>
+          <p class="box-sub">Ini contoh pengaturan yang tampil di aplikasi — <strong style="color:var(--text)">semua nilainya bisa Anda ubah</strong> sebelum bot berjalan, bukan setting terkunci.</p>
+          <table class="set-table">
+            <tbody>
+              <tr><th scope="row">Mode grid</th><td>Grid Dinamis <small>dapat diaktifkan / dimatikan</small></td></tr>
+              <tr><th scope="row">Tingkat grid</th><td>2 tingkat</td></tr>
+              <tr><th scope="row">Lot per tingkat</th><td>0,01 lot <small>mulai dari lot kecil</small></td></tr>
+              <tr><th scope="row">Jarak grid</th><td>250 poin</td></tr>
+              <tr><th scope="row">Arah perdagangan</th><td>Pembalikan <small>atau Searah / Dua Arah</small></td></tr>
+              <tr><th scope="row">Take Profit (TP)</th><td><span class="g">320 poin</span> <small>terpasang sejak awal</small></td></tr>
+              <tr><th scope="row">Stop Loss (SL)</th><td><span class="r">500 poin</span> <small>terpasang sejak awal</small></td></tr>
+              <tr><th scope="row">SL Ekuitas</th><td><span class="y">8%</span> <small>rem pengaman modal</small></td></tr>
+            </tbody>
+          </table>
+          <p class="box-sub" style="margin-top:18px">TP dan SL dipasang <strong style="color:var(--text)">sejak awal</strong>, bukan ditambahkan belakangan. Di atasnya masih ada <strong style="color:var(--text)">SL Ekuitas</strong> sebagai rem pengaman bila kerugian menyentuh batas persen yang Anda tetapkan.</p>
+        </div>
+
+        <div class="trust-box">
+          <h3><span class="ic green" aria-hidden="true"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6z"/><path d="m9 12 2 2 4-4.5"/></svg></span>Sistem Perlindungan Cerdas</h3>
+          <p class="box-sub">Filter perdagangan yang bisa Anda aktifkan dan sesuaikan — bot berhenti membuka risiko baru saat kondisi tidak bersahabat.</p>
+          <div class="protect-list">
+            <div class="protect">
+              <span class="ic" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 5h13M4 12h16M4 19h10"/></svg></span>
+              <div><b>Filter berita berdampak tinggi &amp; menengah</b><p>Bot jeda di sekitar rilis berita — contohnya <strong>10 menit sebelum / 40 menit sesudah</strong> berita berdampak tinggi, dan <strong>5 / 20 menit</strong> untuk yang menengah.</p></div>
+            </div>
+            <div class="protect">
+              <span class="ic" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>
+              <div><b>Jendela Tanpa Perdagangan</b><p>Rentang waktu bebas trading yang Anda tentukan — contoh <strong>30 / 30 menit</strong> — agar bot tidak entry di jam yang Anda hindari.</p></div>
+            </div>
+            <div class="protect">
+              <span class="ic" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l6 6 4-4 8 8"/><path d="M21 12v5h-5"/></svg></span>
+              <div><b>Batas drawdown harian</b><p>Contoh batas <strong>5%</strong> per hari: bila tercapai, bot berhenti menambah risiko hari itu.</p></div>
+            </div>
+            <div class="protect">
+              <span class="ic" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M8 5H5v14h3M16 5h3v14h-3M5 12h14"/></svg></span>
+              <div><b>Batas spread maksimal</b><p>Contoh <strong>45 poin</strong>: saat spread melebar melebihi batas, bot menahan entry agar biaya trading tidak membengkak.</p></div>
+            </div>
+            <div class="protect">
+              <span class="ic" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg></span>
+              <div><b>Target profit harian (opsional)</b><p>Tetapkan target harian dalam <strong>$ atau %</strong>; bot otomatis <strong>No Trade</strong> setelah target tercapai, hingga hari berganti atau target diubah/dimatikan.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="trust-bottom">
+        <div class="trust-box">
+          <h3><span class="ic green" aria-hidden="true"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M3 11h18M7 15.5h4"/></svg></span>Demo dan Real terpisah jelas</h3>
+          <p class="box-sub">Di aplikasi, <strong style="color:var(--text)">Akun Demo</strong> dan <strong style="color:var(--text)">Akun Real Exness</strong> adalah dua pilihan yang terpisah dan selalu terlihat statusnya — tidak ada perpindahan diam-diam.</p>
+          <div class="demo-real">
+            <div class="dr-card">
+              <span class="dr-tag">Mulai di sini</span>
+              <b>Akun Demo</b>
+              <p>Latihan menjalankan bot GRID, mencoba preset dan setting, tanpa uang asli yang dipertaruhkan.</p>
+            </div>
+            <div class="dr-card real">
+              <span class="dr-tag">Bila sudah siap</span>
+              <b>Exness Real</b>
+              <p>Pindah ke akun real hanya bila Anda sudah paham cara bot bekerja dan siap dengan risikonya.</p>
+            </div>
+          </div>
+          <div class="funds-note">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+            <span><strong>Dana tetap di akun Exness milik Anda sendiri.</strong> MiraTrade adalah aplikasi pengatur botnya — deposit dan penarikan dilakukan langsung di Exness, bukan dititipkan ke MiraTrade.</span>
+          </div>
+        </div>
+
+        <div class="trust-box honest">
+          <h3><span class="ic" aria-hidden="true"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5M12 8h.01"/></svg></span>Yang perlu Anda tahu sebelum mulai</h3>
+          <ul>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg><span><strong>GRID bisa floating saat tren kuat.</strong> Bila harga bergerak satu arah terus-menerus, posisi terbuka dapat menahan kerugian sementara (floating) yang membesar. Itulah sebabnya ada SL, SL Ekuitas, dan batas drawdown.</span></li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg><span><strong>Win rate 84% adalah riwayat, bukan jaminan.</strong> Angka itu berasal dari 99 order yang tampil di aplikasi; hasil berikutnya bisa berbeda, termasuk rugi.</span></li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg><span><strong>Mulai dari demo dan lot kecil.</strong> Pahami dulu perilaku bot di akun demo, lalu bila pindah ke real, mulai dari lot terkecil seperti contoh 0,01.</span></li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg><span><strong>Tidak ada janji profit.</strong> Siapa pun yang menjanjikan profit pasti dari trading patut Anda curigai — kami memilih menunjukkan setting, perlindungan, dan risikonya apa adanya.</span></li>
+          </ul>
+          <p class="honest-close">Kejujuran ini bukan kelemahan — justru alasan untuk percaya. Demo dulu, paham dulu, baru real.</p>
+        </div>
+      </div>
+
+      <div class="trust-cta">
+        <a class="btn btn-white" href="https://miratrade.biz.id/?install=1" target="_blank" rel="noopener">Install Aplikasi — Mulai dari Demo</a>
+        <a class="btn btn-ghost" href="#faq">Baca FAQ Kepercayaan</a>
+      </div>
+    </div>
+  </section>
+
   <!-- FAQ -->
   <section id="faq">
     <div class="wrap">
@@ -964,6 +1276,22 @@ footer{margin-top:140px;border-top:1px solid rgba(160,195,255,.09);padding:84px 
         <div class="faq-item">
           <button class="faq-btn" aria-expanded="false">Fitur apa saja yang tersedia di aplikasi? <span class="chev">›</span></button>
           <div class="faq-body">Kinerja bot real-time (Total P/L dan perdagangan Buka/Tertunda/Ditutup), <strong>ekspor riwayat CSV</strong>, notifikasi audio saat Take Profit, perlindungan anti lonjakan berita, paket <strong>Advanced Plan</strong>, dan masuk praktis dengan akun Google.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">Apakah dana saya dipegang MiraTrade? <span class="chev">›</span></button>
+          <div class="faq-body"><strong>Tidak.</strong> Dana Anda tetap berada di <strong>akun Exness milik Anda sendiri</strong> — deposit dan penarikan dilakukan langsung di Exness. MiraTrade adalah aplikasi yang mengatur bot GRID di akun tersebut melalui Exness MT5 Cloud, bukan tempat penitipan dana.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">Bisakah bot dimatikan kapan saja? <span class="chev">›</span></button>
+          <div class="faq-body"><strong>Bisa.</strong> Anda yang mengaktifkan bot dari layar Robot Saya, dan Anda pula yang dapat <strong>mematikannya kapan saja</strong> dari aplikasi. Setting, preset, dan filternya pun dapat diubah — tidak ada yang terkunci dari Anda.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">Apa yang terjadi saat berita besar dirilis? <span class="chev">›</span></button>
+          <div class="faq-body"><strong>Sistem Perlindungan Cerdas</strong> menjeda bot di sekitar rilis berita berdampak tinggi dan menengah (contohnya 10 menit sebelum sampai 40 menit sesudah berita berdampak tinggi), dilengkapi Jendela Tanpa Perdagangan, batas spread maksimal, dan batas drawdown harian. Filter ini <strong>mengurangi</strong> risiko lonjakan harga, bukan menghilangkannya sama sekali.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">Kenapa harus demo dulu? <span class="chev">›</span></button>
+          <div class="faq-body">Karena <strong>GRID bisa floating saat tren kuat</strong> dan tidak ada bot yang menjamin profit. Di akun demo Anda dapat mencoba preset Konservatif, Optimal, Agresif, atau Kustom, melihat cara Analisa Market Bot menunggu konfirmasi entry, dan memahami risikonya <strong>tanpa mempertaruhkan uang asli</strong>. Pindah ke real hanya bila sudah paham dan siap — mulai dari lot kecil.</div>
         </div>
         <div class="faq-item">
           <button class="faq-btn" aria-expanded="false">Bagaimana cara mulai? <span class="chev">›</span></button>
@@ -1045,6 +1373,7 @@ footer{margin-top:140px;border-top:1px solid rgba(160,195,255,.09);padding:84px 
         <a href="#berita">Berita &amp; Kalender</a>
         <a href="#fitur">Fitur Utama</a>
         <a href="#cara-kerja">Cara Kerja</a>
+        <a href="#transparansi">Transparansi Bot</a>
         <a href="https://miratrade.biz.id/?install=1" target="_blank" rel="noopener">Install Aplikasi</a>
       </nav>
       <nav aria-label="Bot GRID">
@@ -1134,7 +1463,7 @@ footer{margin-top:140px;border-top:1px solid rgba(160,195,255,.09);padding:84px 
   accordion('featAcc','acc-item','acc-btn');
   accordion('faqList','faq-item','faq-btn');
 
-  var revealEls=document.querySelectorAll('section .rule, section h2, section .lead, .card, .market, .why .item, .feat, .step, .step-wide, .compare, .faq, .final, .markets-note');
+  var revealEls=document.querySelectorAll('section .rule, section h2, section .lead, .card, .market, .why .item, .feat, .step, .step-wide, .compare, .faq, .final, .markets-note, .robot-panel, .trust-copy, .trust-box, .trust-cta');
   if(!reduced && 'IntersectionObserver' in window){
     revealEls.forEach(function(el){
       el.classList.add('reveal');
