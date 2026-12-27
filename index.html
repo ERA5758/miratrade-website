@@ -656,8 +656,8 @@ footer{margin-top:140px;border-top:1px solid rgba(160,195,255,.09);padding:84px 
 .ea-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:34px}
 .ea-card{border:1px solid var(--line);border-radius:22px;padding:22px;background:var(--panel)}
 .ea-card h3{margin:0 0 8px;font-size:17px}.ea-card p{color:var(--muted);line-height:1.7;font-size:14.5px;margin:0}
-.ea-list{columns:2;column-gap:28px;color:var(--muted);line-height:2;font-size:14.5px;margin:18px 0 0;padding-left:18px}
-@media(max-width:640px){.ea-list{columns:1}}
+.ea-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;list-style:none;margin:22px 0 0;padding:0}.ea-list li{border:1px solid var(--line);border-radius:16px;padding:14px 16px;background:var(--panel);color:var(--muted);line-height:1.6;font-size:14px}.ea-list strong{display:block;color:var(--text,#f5f7fc);font-size:15px;margin-bottom:3px}.ea-note{color:var(--muted);line-height:1.7;font-size:14.5px;margin:16px 0 0}
+@media(max-width:640px){.ea-list{grid-template-columns:1fr}}
 .mira-fig{margin:34px 0 0;border:1px solid var(--line);border-radius:26px;overflow:hidden;background:var(--panel)}
 .mira-fig img{display:block;width:100%;height:auto}
 .mira-fig figcaption{padding:16px 20px;color:var(--muted);font-size:14px;line-height:1.7}
@@ -1062,12 +1062,21 @@ footer{margin-top:140px;border-top:1px solid rgba(160,195,255,.09);padding:84px 
       <h2>13 EA Scalping, <em>Mira AI Scanner</em> &amp; MiraHub</h2>
       <p class="lead">Semua paket bebas memakai <strong>13 EA</strong> — 12 EA scalping plus <strong>Mira GRID Micro Scalping</strong> — tanpa dikunci per paket. Yang membedakan paket adalah kuota bot aktif: <strong>Basic 2, Advanced 5, Pro 25</strong> bot aktif.<span class="help-tip"><button type="button" aria-label="Penjelasan kuota bot aktif">?</button><span class="tip">Kuota bot aktif adalah jumlah bot yang boleh berjalan bersamaan. Semua 13 EA tetap bisa dipilih di paket mana pun; naik paket menambah jumlah bot yang berjalan sekaligus dan jumlah akun.</span></span></p>
       <ul class="ea-list">
-        <li>Mira EMA Pullback</li><li>Mira Supertrend Momentum</li><li>Mira Ichimoku Kumo Scalp</li>
-        <li>Mira Bollinger Squeeze Breakout</li><li>Mira Donchian Breakout</li><li>Mira London Breakout</li>
-        <li>Mira VWAP Reversion</li><li>Mira Range Stochastic</li><li>Mira MACD Zero Momentum</li>
-        <li>Mira Keltner Pullback</li><li>Mira CCI Extreme Reversal</li><li>Mira New York Opening Range</li>
-        <li><strong>Mira GRID Micro Scalping</strong></li>
+        <li><strong>1. Mira EMA Pullback</strong>Trend following — menunggu harga pullback ke EMA 20 lalu masuk lagi searah tren. XAUUSD, EURUSD, GBPUSD · M5 · sesi London &amp; New York.</li>
+        <li><strong>2. Mira Supertrend Momentum</strong>Momentum tren kuat — Supertrend berbalik arah dengan dukungan ADX. XAUUSD, GBPUSD, USDJPY, BTCUSD · M5 · sesi London &amp; New York.</li>
+        <li><strong>3. Mira Ichimoku Kumo Scalp</strong>Trend following — hanya searah posisi harga terhadap awan Kumo. XAUUSD · M5/M15 · sesi London &amp; New York.</li>
+        <li><strong>4. Mira Bollinger Squeeze Breakout</strong>Breakout volatilitas — masuk mengikuti penembusan sesudah Bollinger Band menyempit. XAUUSD, EURUSD, GBPUSD · M5 · awal London &amp; awal New York.</li>
+        <li><strong>5. Mira Donchian Breakout</strong>Breakout tren — mengikuti penembusan high/low 20 candle searah tren besar. XAUUSD, USDJPY, BTCUSD, indeks · M5/M15 · sesi London &amp; New York.</li>
+        <li><strong>6. Mira London Breakout</strong>Breakout sesi — mengikuti arah harga keluar dari range Asia saat London dibuka. EURUSD, GBPUSD, XAUUSD · M5/M15 · awal sesi London.</li>
+        <li><strong>7. Mira VWAP Reversion</strong>Mean reversion — mencari harga yang menjauh terlalu jauh dari VWAP untuk kembali mendekat, cocok saat sideways. XAUUSD, EURUSD, indeks · M5 · sesi London &amp; New York.</li>
+        <li><strong>8. Mira Range Stochastic</strong>Range trading — beli dekat batas bawah, jual dekat batas atas range sideways. EURUSD, USDJPY, XAUUSD · M5 · sesi Asia &amp; awal London.</li>
+        <li><strong>9. Mira MACD Zero Momentum</strong>Momentum tren — perpotongan MACD searah garis nol dan tren besar. XAUUSD, GBPUSD, BTCUSD · M5/M15 · sesi London &amp; New York.</li>
+        <li><strong>10. Mira Keltner Pullback</strong>Trend following adaptif volatilitas — pullback ke garis tengah Keltner (EMA + ATR). XAUUSD, GBPUSD, minyak · M5 · sesi London &amp; New York.</li>
+        <li><strong>11. Mira CCI Extreme Reversal</strong>Reversal cepat — mengambil gerakan balik pendek sesudah CCI ekstrem; label risiko tinggi. XAUUSD, GBPUSD · M1/M5 · sesi London &amp; New York.</li>
+        <li><strong>12. Mira New York Opening Range</strong>Breakout sesi — mengikuti penembusan range 30 menit pertama pembukaan Amerika. XAUUSD, US30, NAS100 · M5 · pembukaan Amerika (malam WIB).</li>
+        <li><strong>13. Mira GRID Micro Scalping</strong>GRID jarak rapat untuk pasar sideways — maks. 4 level, lot tiap level sama, tanpa martingale; entry awal saat ADX rendah. Sesi London &amp; New York.</li>
       </ul>
+      <p class="ea-note">Ketigabelas EA ini untuk <strong>edukasi dan simulasi demo</strong> — bukan saran investasi, tanpa janji winrate atau profit. Kenali karakter tiap EA di demo dulu: demo dulu, paham dulu, baru real.</p>
       <div class="ea-grid">
         <article class="ea-card"><h3>Mira AI Scanner — khusus Pro</h3><p>Sebelum EA scalping entry, Scanner memeriksa kualitas sinyal lebih dulu. Hasilnya tampil sebagai <strong>pop-up</strong>, tercatat di <strong>jurnal</strong>, dan snapshot-nya bisa dikirim ke grup WhatsApp Anda lengkap dengan alasannya.<span class="help-tip"><button type="button" aria-label="Penjelasan Mira AI Scanner">?</button><span class="tip">Scanner adalah lapisan pemeriksaan tambahan, bukan jaminan hasil. Sinyal yang lolos tetap bisa rugi; keputusan dan risiko tetap di tangan Anda.</span></span></p></article>
         <article class="ea-card"><h3>Asisten Mira AI</h3><p>Tanya-jawab dan bantuan menyusun strategi di dalam aplikasi. <strong>Basic: terkunci. Advanced: 500 balasan/bulan. Pro: 2.000 balasan/bulan.</strong> Asisten bersifat edukasi — bukan saran investasi dan tidak mengeksekusi order untuk Anda.</p></article>
